@@ -61,6 +61,7 @@ Status key: ✅ Live (page built) · 🟡 Planned · ⚪ Needs business input
 | AAC autism / AAC device | Informational | MOFU | /blog/aac-and-autism/ | Medium | Needs verification |
 | occupational therapy activities for autism | Informational | MOFU | /blog/occupational-therapy-for-autism/ | Medium | Needs verification |
 | sensory processing autism | Informational | TOFU | /blog/sensory-processing-and-autism/ | Medium | Needs verification |
+| toilet training autism (potty training autistic child) | Informational | TOFU | /blog/toilet-training-autism/ | Medium | Needs verification |
 | ABA therapy jobs / RBT jobs Westminster | Navigational (job seekers) | — | future /careers/ page | Low (for leads) | Needs verification |
 | ABA therapy in Vietnamese | Local / commercial | BOFU | future Vietnamese page — only if staff are verified | ⚪ Needs business input | Needs verification |
 | social skills group autism Orange County | Commercial | BOFU | not offered on current site — do not target | ⚪ Needs business input | Needs verification |
@@ -106,6 +107,7 @@ Each primary keyword is owned by **one** page. Other pages may mention the topic
 | echolalia in autism (what is echolalia, scripting autism) | Informational | /blog/echolalia-in-autism/ | /services/speech-language-therapy/ | /blog/speech-therapy-for-autism/ (keeps the broader SLP how-to) | Early signs, speech therapy articles | ✅ (added 2026-11-26) |
 | stimming in autism (what is stimming, hand flapping autism) | Informational | /blog/stimming-in-autism/ | /services/occupational-therapy/ | /blog/is-aba-therapy-controversial/ (keeps the ABA-and-stimming stance; link only) | Sensory, meltdown, ABA controversy articles | ✅ (added 2026-11-26) |
 | early start transition at age 3 (turning 3 early start california) | Informational / local | /blog/what-happens-after-early-start-at-age-3/ | /services/parent-training/ | /blog/iep-for-autism-orange-county/ (keeps IEP process), /blog/early-intervention-for-autism/ | Early intervention, IEP, RCOC intake articles | ✅ (added 2026-11-26) |
+| toilet training autism | Informational | /blog/toilet-training-autism/ | — | — | Parent resources and related daily-living content | 🟡 Planned; qualitative search phrasing reviewed 2026-12-01; volume/KD unverified |
 
 ### Cannibalization decisions made
 
@@ -116,7 +118,7 @@ Each primary keyword is owned by **one** page. Other pages may mention the topic
 - **Added, based on autocomplete:** "Does Medi-Cal cover ABA therapy?" and "Why is ABA therapy controversial?"
 - **Service pages vs. blog posts:** service pages own the local/commercial phrasing ("… in Westminster, CA"). Blog posts own the question phrasing ("what is…", "how does…").
 
-## 3. Per-article targeting (20 articles)
+## 3. Per-article targeting (22 articles)
 
 | # | Slug | Primary keyword | Secondary keywords | Intent | Funnel | Supports |
 |---|---|---|---|---|---|---|
@@ -141,6 +143,7 @@ Each primary keyword is owned by **one** page. Other pages may mention the topic
 | 19 | occupational-therapy-for-autism | occupational therapy for autism | OT for autistic child, at home, activities, fine motor | Informational | MOFU | Occupational Therapy |
 | 20 | sensory-processing-and-autism | sensory processing autism | sensory issues, sensory integration, seeking vs avoiding, overload | Informational | TOFU | Occupational Therapy |
 | 21 | autism-treatment-options | autism treatment options | autism therapy for children, types of autism therapy, autism services (informational only; local/commercial "autism services" stays with /services/ and /locations/orange-county-ca/) | Informational | TOFU | ABA Therapy |
+| 22 | toilet-training-autism | toilet training autism | potty training autistic child, readiness, visual schedule, non-speaking communication, sensory issues, accidents and constipation | Informational | TOFU | Parent resources |
 
 ## 4. Next steps to verify
 

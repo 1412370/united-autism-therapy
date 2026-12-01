@@ -64,22 +64,43 @@ Keyword ownership rule (avoid cannibalization): each article targets ONLY its ow
 
 ## 3. Verified authoritative sources (prefer these; you may WebFetch to verify others)
 
-- CDC — Signs and Symptoms of ASD: https://www.cdc.gov/autism/signs-symptoms/index.html
-- CDC — Screening/Diagnosis of ASD: https://www.cdc.gov/autism/diagnosis/index.html (AAP recommends autism-specific screening at 18 and 24 months; general developmental screening at 9, 18, 30 months; no blood test; diagnosis by developmental pediatricians, child psychologists, etc.)
-- CDC — Treatment and Intervention for ASD: https://www.cdc.gov/autism/treatment/index.html (behavioral incl. ABA, DTT, PRT; developmental incl. speech & OT; educational TEACCH; social-relational; "no medications that treat the core symptoms")
-- CDC — Learn the Signs. Act Early. (free Milestone Tracker): https://www.cdc.gov/act-early/index.html
-- NICHD — Autism Treatments: https://www.nichd.nih.gov/health/topics/autism/conditioninfo/treatments (no single standard treatment; individualized; early intervention in preschool years associated with best outcomes; lists parent-mediated therapy, social skills, speech, OT...)
-- NIMH — Autism Spectrum Disorder: https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd
-- AAP clinical report (Hyman, Levy, Myers, 2020) "Identification, Evaluation, and Management of Children With Autism Spectrum Disorder", Pediatrics 145(1): https://publications.aap.org/pediatrics/article/145/1/e20193447/36917
-- BACB — About Behavior Analysis: https://www.bacb.com/about-behavior-analysis/ ; BCBA: https://www.bacb.com/bcba/ ; RBT: https://www.bacb.com/rbt/ ; Ethics: https://www.bacb.com/ethics-information/
-- ASHA — Autism (for the public): https://www.asha.org/public/speech/disorders/autism/ (SLPs assess & teach communication/social skills, recommend and teach AAC; AAC has no prerequisites)
-- ASHA — AAC: https://www.asha.org/public/speech/disorders/aac/
-- AOTA — What is OT: https://www.aota.org/about/what-is-ot
-- California DHCS — Medi-Cal Behavioral Health Treatment: https://www.dhcs.ca.gov/services/medi-cal/Pages/BehavioralHealthTreatment.aspx (BHT incl. ABA for Medi-Cal members under 21 when medically necessary; only a physician or psychologist can determine medical necessity; managed-care members get BHT through their health plan)
-- California DDS — Early Start (birth to 3, IDEA Part C; Early Start BabyLine 800-515-2229): https://www.dds.ca.gov/services/early-start/
-- Regional Center of Orange County (RCOC): https://www.rcocdd.com/ ; intake https://www.rcocdd.com/client-services/intake/ ; Early Start (birth–36 months) https://www.rcocdd.com/client-services/intake/early-start/ ; Lanterman (3+) https://www.rcocdd.com/client-services/intake/lanterman/
-- CalOptima Health (Orange County's Medi-Cal plan): https://www.caloptima.org/
-- IDEA (U.S. Dept. of Education): https://sites.ed.gov/idea/
+### Autism treatment and early intervention
+- CDC — Signs and Symptoms of ASD: https://www.cdc.gov/autism/signs-symptoms/index.html (source read 2026-11-18; signs are not diagnostic on their own, and not every autistic child shows every sign)
+- CDC — Treatment and Intervention for ASD: https://www.cdc.gov/autism/treatment/index.html (source read 2026-11-18; behavioral, developmental, educational, social-relational and psychological approaches; medication can address co-occurring symptoms, not core ASD symptoms)
+- CDC — Learn the Signs. Act Early.: https://www.cdc.gov/act-early/index.html (source read 2026-11-18; milestone resources)
+- CDC — Early Intervention: https://www.cdc.gov/act-early/early-intervention/index.html (source read 2026-11-18; birth-to-3 services, eligibility evaluation, no doctor's referral required; children 3+ are evaluated through the local public school)
+- NICHD — Autism Treatments: https://www.nichd.nih.gov/health/topics/autism/conditioninfo/treatments (source read 2026-11-18; no single standard treatment; approach is individualized)
+- NICHD — Behavioral Management Therapy: https://www.nichd.nih.gov/health/topics/autism/conditioninfo/treatments/behavioral-management
+- NICHD — Medication Treatment: https://www.nichd.nih.gov/health/topics/autism/conditioninfo/treatments/medication-treatment (no medication cures ASD or treats all symptoms; discuss risks with a clinician)
+- NICHD — Parent-Mediated Therapy: https://www.nichd.nih.gov/health/topics/autism/conditioninfo/treatments/parent-mediated (last reviewed 2017; evidence is still developing)
+- NICHD — Early Intervention: https://www.nichd.nih.gov/health/topics/autism/conditioninfo/treatments/early-intervention (source read 2026-11-18; recommends integrated developmental and behavioral intervention once ASD is diagnosed or seriously suspected; use California sources for birth-to-36-month details)
+- NIMH — Autism Spectrum Disorder brochure: https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder (revised 2025; source read 2026-11-18; interventions work best when started as soon as possible after diagnosis; no single best approach; medication targets specific symptoms, not autism itself)
+- Schreibman et al. — Naturalistic Developmental Behavioral Interventions: https://pmc.ncbi.nlm.nih.gov/articles/PMC4513196/ (2015 peer-reviewed consensus paper; source read 2026-11-18; play- and natural-setting approaches that combine behavioral and developmental principles)
+- FDA — Medication Health Fraud for Specific Diseases and Conditions: https://www.fda.gov/drugs/medication-health-fraud/medication-health-fraud-specific-diseases-and-conditions (content current as of 2026-01-28; warns against unproven products marketed to treat autism)
+- FDA — Questions and Answers on Unapproved Chelation Products: https://www.fda.gov/drugs/medication-health-fraud/questions-and-answers-unapproved-chelation-products (content current as of 2016-02-02; OTC chelation products are unapproved and can cause serious harm)
+
+### Communication, occupational therapy and credentials
+- ASHA — Autism and Autism Spectrum Disorder, Practice Portal: https://www.asha.org/practice-portal/clinical-topics/autism/ (source read 2026-11-18; professional-facing guidance on SLP assessment, communication goals, AAC and family-centered care)
+- Communication Health Support Association (CHSA), powered by ASHA — Augmentative and Alternative Communication: https://helpingyoucommunicate.org/article/augmentative-and-alternative-communication-aac (source read 2026-11-18; AAC options have no prerequisites; identify CHSA as the publisher, not ASHA)
+- AOTA — Occupational Therapy Practice Guidelines for Individuals With Autism Spectrum Disorder: https://library.aota.org/OT_Practice_Guidelines_Autism/ (Tomchek & Koenig, 2016; only abstract/table of contents were accessible; supports participation in daily occupations, but do not imply the full guideline was reviewed)
+- BACB — About Behavior Analysis: https://www.bacb.com/about-behavior-analysis/; BCBA: https://www.bacb.com/bcba/; BCaBA: https://www.bacb.com/bcaba/; RBT: https://www.bacb.com/rbt/ (sources read 2026-11-18; use each credential's handbook for requirements not stated on its overview page)
+- BACB — RBT supervision structure: https://www.bacb.com/when-to-establish-an-rbt-requirements-coordinator-structure-within-an-organization/ (source read 2026-11-18; supports an ongoing 5% monthly minimum, but the page does not define the denominator)
+- BACB — Verify Certification: https://www.bacb.com/verify-certification/ (source read 2026-11-18; describes the public Certificant Registry; the registry itself was not searched)
+- BACB — Ethics Information: https://www.bacb.com/ethics-information/ (source read 2026-11-18; links to the codes but does not itself establish which code applies to each credential)
+
+### California and local services
+- Regional Center of Orange County — Intake: https://www.rcocdd.com/client-services/intake/ (source read 2026-11-18; use for Orange County intake and service pathways)
+- Regional Center of Orange County — Early Start: https://www.rcocdd.com/client-services/intake/early-start/ (source read 2026-11-18; serves eligible Orange County children from birth to 36 months; do not add unverified timeline or IFSP details)
+- California DHCS — Medi-Cal Behavioral Health Treatment: https://www.dhcs.ca.gov/services/medi-cal/Pages/BehavioralHealthTreatment.aspx (403 on 2026-11-18; not verified; do not present its coverage details as re-checked)
+- California DDS — Early Start: https://www.dds.ca.gov/services/early-start/ (403 on 2026-11-18; not verified; use RCOC for verified local details)
+
+### Not re-checked or blocked on 2026-11-18
+- AAP clinical report (Hyman, Levy, Myers, 2020), Pediatrics 145(1): https://publications.aap.org/pediatrics/article/145/1/e20193447/36917 (403; no AAP intervention claim was verified)
+- ASHA — Autism for the public: https://www.asha.org/public/speech/disorders/autism/ (404; replace with the ASHA Practice Portal above)
+- ASHA — AAC: https://www.asha.org/public/speech/disorders/aac/ (redirects; use the CHSA destination above and identify its publisher accurately)
+- NIMH — Autism Spectrum Disorders topic page: https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd (read 2026-11-18; general ASD information only, no treatment content; use the NIMH brochure above for treatment claims)
+- AOTA — What is OT: https://www.aota.org/about/what-is-ot (empty response on 2026-11-18; use the CDC treatment page for the general OT description)
+- CDC — Screening/Diagnosis of ASD: https://www.cdc.gov/autism/diagnosis/index.html; California DHCS — Medi-Cal BHT; California DDS — Early Start; CalOptima Health: https://www.caloptima.org/; IDEA: https://sites.ed.gov/idea/ (not re-checked in the 2026-11-18 source review; verify before relying on specific claims)
 
 Never invent statistics. If you use a number, it must come from a source above (or one you have fetched and verified) and be cited. Do not quote prevalence figures unless you fetched the current CDC figure yourself.
 
