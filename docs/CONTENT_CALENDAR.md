@@ -28,7 +28,7 @@ Why these three: each targets a keyword that is not in SEO_KEYWORD_MAP.md's curr
 
 | Target week | Candidate slug | Keyword | Blocker before writing |
 |---|---|---|---|
-| 2026-12-07 | toilet-training-autism | toilet training autism | No verified source yet. Fetch CDC or AAP content on toileting and autism before drafting. |
+| 2026-12-07 | toilet-training-autism | toilet training autism | Parent resources | TOFU | Drafted; AAP/HealthyChildren guidance verified; build and audit pass. Clinical review remains pending. |
 | 2026-12-14 | picky-eating-autism-ot | picky eating autism | The AOTA "What is OT" page returned no content on fetch. Verify manually and get OT review. |
 | 2027-01-11 | commercial-insurance-aba-california | commercial insurance ABA California | Needs DMHC or other official source for plan rules. Do not name plans without verification. |
 
