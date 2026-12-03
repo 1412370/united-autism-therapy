@@ -44,7 +44,7 @@ references:
 ---
 <!-- Image suggestion: real photo of a parent at a consultation table with a clinician, holding a checklist and pen (replace generated placeholder) -->
 
-To choose an ABA provider, check that a Board Certified Behavior Analyst (BCBA) designs and supervises your child's program, ask how goals are chosen and measured, and look for a team that respects your child's comfort and involves you as a partner. Compare a few providers using the same questions, and watch for red flags like promised outcomes or no room for parent input.
+To choose an ABA provider, ask who supervises your child's plan, how your family helps choose goals, and how the team shares progress. Compare a few providers using the same questions, and look for a team that respects your child's comfort and treats you as a partner. Be cautious of promised outcomes or providers who leave no room for parent input.
 
 > **Key takeaways**
 > - Verify the supervising BCBA's certification on the BACB's public registry.
