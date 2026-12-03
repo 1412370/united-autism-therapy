@@ -2,6 +2,11 @@
 
 Record each decision that changes how the site, content, hosting or agents work. Newest first. Do not record routine edits here.
 
+## 2026-12-02: Blog production uses sequential, approval-gated stations
+- Context: the prior article workflow allowed research and drafting in parallel and did not require outline approval, post-draft claim verification, media-rights review, or an explicit publication handoff.
+- Decision: route articles through the ordered stations in `.claude/skills/article-production/SKILL.md`, track station outputs and blockers in task files, require user approval of the outline before drafting, and stop for human review before publication. Require a media plan for every article while keeping additional imagery conditional on reader value; verify provenance and representation for any selected asset. Use the P-series on-page checklist as supplemental guidance when available, subordinate to the Article Brief and repository-enforced checks.
+- Consequences: article work proceeds sequentially and may pause at outline approval or source/media blockers. QA stays read-only and verifies the integrated final draft; no publication, commit, or push is implied.
+
 ## 2026-11-18: Home lead form, direct map embed, ABA/autism keyword coverage
 - Decision (user): the home page has a consultation form section (same form as /contact/). The Google Map shows directly (lazy-loaded iframe) instead of click-to-load. The privacy policy and the CSP `frame-src` in `public/.htaccess` were updated to allow Google Maps.
 - Keywords: added "Applied Behavior Analysis" to the ABA service title/H1, "autism therapy center" to the Westminster title, "Autism Therapy & ABA Services" to the Orange County page (it no longer duplicates the in-home page H1), "autism services" to the services hub, and an "ABA therapy cost" FAQ on /insurance/. New rows are in `SEO_KEYWORD_MAP.md`.

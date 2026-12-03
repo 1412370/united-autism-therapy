@@ -6,7 +6,7 @@ How the Main Agent turns a request into delegated tasks, runs them, checks the r
 
 | Request | Agents | Order |
 |---|---|---|
-| New blog article | research-analyst (sources) in parallel with content-strategist (draft); then qa-specialist | Research and draft in parallel, then QA |
+| New blog article | research-analyst, content-strategist, QA; Main Agent coordinates | Sequential gated stations in `.claude/skills/article-production/SKILL.md`; no drafting before outline approval |
 | Service page or copy change | content-strategist, then qa-specialist | Sequential |
 | Site bug or feature under `src/` | web-developer, then qa-specialist | Sequential |
 | Content and code change together | content-strategist and web-developer in parallel (disjoint files), then qa-specialist | Parallel, then QA |
@@ -31,7 +31,23 @@ Owned files (may write): <explicit list>
 Read-only files: <list>
 Acceptance criteria:
 - <checkable item>
+
+Station tracker:
+| Station | Owner | Status | Output / blocker |
+|---|---|---|---|
+| Topic and keyword | Main Agent | pending | |
+| Research packet | research-analyst | pending | |
+| Outline approval | Main Agent + user | pending | |
+| Draft | content-strategist | pending | |
+| Claim and source review | research-analyst + Main Agent | pending | |
+| Media plan and rights | Main Agent | pending | |
+| Editorial polish | content-strategist | pending | |
+| On-page and internal links | content-strategist + Main Agent | pending | |
+| QA and site verification | qa-specialist | pending | |
+| Publication handoff | Main Agent + user | pending | |
+
 Status: pending | in_progress | review | done | blocked
+Approval: outline=pending; publication=pending
 ```
 
 When the task is done, the Main Agent moves the file to `tasks/completed/`.

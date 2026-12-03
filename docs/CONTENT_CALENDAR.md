@@ -1,6 +1,6 @@
 # Content Calendar — United Autism Therapy
 
-Last updated: 2026-11-04. Owner: content lead. Cadence follows CONTENT_STRATEGY.md (2 articles per month, then 2–4 per month driven by Search Console data).
+Last updated: 2026-12-03. Owner: content lead. Cadence follows CONTENT_STRATEGY.md (2 articles per month, then 2–4 per month driven by Search Console data).
 
 ## How items move through the calendar
 
@@ -24,12 +24,12 @@ Last updated: 2026-11-04. Owner: content lead. Cadence follows CONTENT_STRATEGY.
 
 Why these three: each targets a keyword that is not in SEO_KEYWORD_MAP.md's current table, so there is no cannibalization. Each is linked from at least one existing article or service page, or is linked from the other new articles. Add links from existing pages once the articles are live (see "Internal link follow-ups").
 
-## Queue (not yet written, with blockers)
+## Queue and drafts (not yet published)
 
-| Target week | Candidate slug | Keyword | Blocker before writing |
+| Target week | Candidate slug | Keyword | Status / blocker |
 |---|---|---|---|
-| 2026-12-07 | toilet-training-autism | toilet training autism | Parent resources | TOFU | Drafted; AAP/HealthyChildren guidance verified; build and audit pass. Clinical review remains pending. |
-| 2026-12-14 | picky-eating-autism-ot | picky eating autism | The AOTA "What is OT" page returned no content on fetch. Verify manually and get OT review. |
+| 2026-12-07 | toilet-training-autism | toilet training autism | Parent resources (TOFU). Drafted; AAP/HealthyChildren guidance verified; build and audit pass. Clinical review remains pending. |
+| 2026-12-04 | picky-eating-autism-ot | picky eating autism | Occupational Therapy (TOFU). Article is publication-ready locally: draft/noindex removed, user-owned replacement food still-life integrated, build and audit pass. Not live yet; deployment awaits the user's commit/push workflow. AOTA and AAP Pediatrics pages returned 403 and remain excluded; EatRight timed out and PubMed pages were snippet-only, so none are cited. OT review remains recommended before adding `reviewedBy`. |
 | 2027-01-11 | commercial-insurance-aba-california | commercial insurance ABA California | Needs DMHC or other official source for plan rules. Do not name plans without verification. |
 
 ## Not scheduled (business input needed)
@@ -54,7 +54,10 @@ Why these three: each targets a keyword that is not in SEO_KEYWORD_MAP.md's curr
 |---|---|---|
 | https://www.asha.org/public/speech/disorders/autism/ | 404 | Replace in docs/ARTICLE_BRIEF.md and in any article that cites it. |
 | https://www.dds.ca.gov/services/early-start/ | 403 to automated fetch | Check manually in a browser before citing it. |
-| https://www.aota.org/about/what-is-ot | Empty content to automated fetch | Check manually before citing it. |
+| https://www.aota.org/about/what-is-ot | 403 to automated fetch on 2026-12-03 (previously empty content) | Do not bypass or cite this page as re-verified; use accessible verified sources for any OT-adjacent claims. |
+| https://publications.aap.org/pediatrics/article/145/1/e20193447/36917 | 403 on 2026-12-03 | Excluded; no claims from the report are used. |
+| https://www.eatright.org/health/health-conditions/intellectual-and-developmental-disabilities/nutrition-for-your-child-with-autism-spectrum-disorder-asd | Timed out during fetch on 2026-12-03 | Not cited; re-check before relying on the page. |
+| https://pubmed.ncbi.nlm.nih.gov/33666799/ and https://pubmed.ncbi.nlm.nih.gov/36356224/ | Cookie-only fetch; search-result snippets only on 2026-12-03 | Not cited or treated as verified source text; no claims from these reviews are used. |
 
 ## Measurement
 
