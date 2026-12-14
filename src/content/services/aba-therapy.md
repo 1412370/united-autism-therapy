@@ -25,7 +25,7 @@ We also look at behaviors that make learning or daily life harder, such as meltd
 
 Most of our families receive ABA at home. Your child can receive ABA in the setting that fits their goals, and many families combine more than one:
 
-- **[In-home ABA](/services/in-home-aba/)** — our core service — throughout Westminster and Orange County, so your child learns during real family routines.
+- **[In-home ABA](/services/in-home-aba/)** — our core service — in Westminster and our five-county service area: Orange, Riverside, San Diego, San Bernardino and Santa Clara Counties. In-home ABA is launching in Orange County first; availability elsewhere may depend on neighborhood and schedule, so contact us to confirm.
 - **[Center-based ABA](/services/center-based-aba/)** at our location on Beach Blvd in Westminster, with a structured environment and chances to practice skills near peers.
 - **[School-based ABA](/services/school-based-aba/)** to support routines, transitions and participation in the classroom, where the school permits.
 

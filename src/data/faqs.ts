@@ -31,7 +31,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     id: 'in-home',
     title: 'In-home ABA therapy',
     items: [
-      { q: 'Do your therapists come to our home?', a: 'Yes. In-home ABA is our core service. Your child’s therapist comes to your home for scheduled sessions, and your BCBA supervises the program, reviews progress and coaches caregivers. We serve families across Orange, Riverside, San Diego, San Bernardino and Santa Clara Counties.', link: { href: '/services/in-home-aba/', label: 'In-home ABA therapy' } },
+      { q: 'Do your therapists come to our home?', a: 'Yes. In-home ABA is our core service. Your child’s therapist comes to your home for scheduled sessions, and your BCBA supervises the program, reviews progress and coaches caregivers. Our service area includes Westminster and Orange, Riverside, San Diego, San Bernardino and Santa Clara Counties, with in-home ABA launching in Orange County first. Availability depends on neighborhood and schedule; contact us to confirm.', link: { href: '/services/in-home-aba/', label: 'In-home ABA therapy' } },
       { q: 'What happens during an in-home ABA session?', a: 'Sessions mix play, focused practice of your child’s goals and real routines such as snack time, getting dressed or cleaning up. The therapist records data during the session so the BCBA can see what is working and adjust the plan.', link: { href: '/blog/what-happens-in-an-aba-therapy-session/', label: 'What happens during a home session' } },
       { q: 'Does a parent need to be home during sessions?', a: 'Yes, a parent or caregiver generally needs to be home during in-home sessions. Being nearby also lets you see strategies in action and practice them with support from the team.', link: { href: '/services/parent-training/', label: 'Parent training' } },
       { q: 'How should we prepare our home for ABA?', a: 'You do not need special equipment. A space with fewer distractions, a few of your child’s favorite toys or snacks, and a predictable session time usually help. Your BCBA will make suggestions during intake.', link: { href: '/blog/preparing-your-home-for-aba/', label: 'Preparing your home for ABA' } },
@@ -63,7 +63,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     id: 'visit',
     title: 'Location & hours',
     items: [
-      { q: 'Where are you located?', a: `United Autism Therapy is based at ${fullAddress}. We provide in-home ABA to families across Orange, Riverside, San Diego, San Bernardino and Santa Clara Counties, launching in Orange County first.`, link: { href: '/locations/westminster-ca/', label: 'Our Westminster location' } },
+      { q: 'Where are you located?', a: `United Autism Therapy is based at ${fullAddress}. Our in-home ABA service area includes Orange, Riverside, San Diego, San Bernardino and Santa Clara Counties, with services launching in Orange County first. Availability outside Orange County may depend on your neighborhood and schedule; contact us to confirm.`, link: { href: '/locations/westminster-ca/', label: 'Our Westminster location' } },
       { q: 'What are your hours?', a: `We are open ${openHoursText}${closedDaysPluralText ? `, and closed on ${closedDaysPluralText}` : ''}.` },
       { q: 'What happens at the free consultation?', a: 'We listen to your concerns and goals, answer your questions, explain the intake and insurance steps, and help you decide whether in-home ABA is a good fit. There is no obligation.', link: { href: '/blog/how-to-start-in-home-aba-therapy/', label: 'How to start in-home ABA' } },
     ],
