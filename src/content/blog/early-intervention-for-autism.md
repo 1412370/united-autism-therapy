@@ -1,6 +1,7 @@
 ---
 title: "Early Intervention for Autism: A Parent's Guide"
 h1: "Early Intervention for Autism: Why It Matters and How to Start"
+summary: "Early intervention for autism includes supports such as parent coaching, speech-language therapy, occupational therapy, and developmental or behavioral services during early childhood. In California, Early Start serves eligible infants and toddlers from birth to 36 months. Families can request an evaluation without waiting for an autism diagnosis; eligibility is based on developmental delay or risk, as assessed by the regional center."
 description: "What early intervention for autism includes, why starting early can help, and how California Early Start works for babies and toddlers from birth to age 3."
 slug: early-intervention-for-autism
 date: 2026-08-01
@@ -47,7 +48,7 @@ references:
 ---
 <!-- Image suggestion: real photo of a therapist and parent on a living room floor with a toddler, playing with a shape sorter (replace generated placeholder) -->
 
-Early intervention for autism means support that starts in the baby, toddler, and preschool years, such as parent coaching, speech therapy, occupational therapy, and developmental or behavioral therapy. Research suggests that starting early can make a real difference in how children build skills. In California, children from birth to age 3 can get early intervention through Early Start, and you do not need an autism diagnosis to ask for an evaluation.
+Early intervention for autism means support that starts in the baby, toddler, and preschool years, such as parent coaching, speech therapy, occupational therapy, and developmental or behavioral therapy. In California, children from birth to age 3 may be eligible for Early Start through their local regional center. Families can ask for an evaluation without waiting for an autism diagnosis; eligibility is assessed based on developmental delay or risk. Learn more from the [California Department of Developmental Services](https://www.dds.ca.gov/services/early-start/what-is-early-start/) and the [Regional Center of Orange County](https://www.rcocdd.com/client-services/intake/early-start/).
 
 > **Key takeaways**
 > - The NICHD says early diagnosis and intervention, such as during preschool or before, are more likely to have major positive effects on symptoms and later skills.

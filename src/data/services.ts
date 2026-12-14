@@ -45,10 +45,10 @@ export const SERVICES = [
     seoTitle: 'In-Home ABA Therapy in Orange County, CA',
     h1: 'In-Home ABA Therapy in Westminster & Orange County',
     description:
-      'In-home ABA therapy for children with autism across Westminster and Orange County, CA. BCBA-designed plans, skills taught in daily routines, parents coached.',
+      'In-home ABA therapy for children with autism in Westminster and Orange County, CA. BCBA-designed plans, skills taught in daily routines, parents coached.',
     summary: 'BCBA-designed ABA therapy in your home, built around your child’s everyday routines, with parents coached along the way.',
     answer:
-      'In-home ABA therapy is Applied Behavior Analysis delivered in your family’s home. At United Autism Therapy, a Board Certified Behavior Analyst (BCBA) designs your child’s plan, a Registered Behavior Technician (RBT) works with your child during real routines like play, meals and getting dressed, and parents are coached so skills carry over between sessions. We serve families across Orange, Riverside, San Diego, San Bernardino and Santa Clara Counties, CA.',
+      'In-home ABA therapy is Applied Behavior Analysis delivered in your family’s home. At United Autism Therapy, a Board Certified Behavior Analyst (BCBA) designs your child’s plan, and a Registered Behavior Technician (RBT) works with your child during everyday routines. Our service area includes Westminster and Orange, Riverside, San Diego, San Bernardino and Santa Clara Counties, with in-home ABA launching in Orange County first. Availability depends on neighborhood and schedule; contact us to confirm.',
     primaryKeyword: 'in home ABA therapy Orange County',
     secondaryKeywords: ['in home ABA therapy', 'in home ABA therapy Westminster', 'home-based ABA', 'ABA therapy at home', 'in home ABA therapy near me'],
     parent: 'aba-therapy',
